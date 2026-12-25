@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 2829 >> stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+(CFPB CREDIT-CARD CONSUMER COMPLAINT ESCALATION DOSSIER \(Q1-Q4 2026\)) Tj T*
+(====================================================================) Tj T*
+(Source: Consumer Financial Protection Bureau - Filtered Credit Card Narratives) Tj T*
+() Tj T*
+([CASE CFPB-901242] 2026-01-19 | Issuer: Crestline Card Services | State: TX) Tj T*
+(Issue: Unexpected late fee charged despite active autopay enrollment.) Tj T*
+(Narrative: My autopay was scheduled for the 15th. Crestline processed it on) Tj T*
+(the 16th due to weekend settlement lag and billed a $39 late fee.) Tj T*
+(Timely Response: Yes | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901243] 2026-02-03 | Issuer: Apex National Bank | State: NY) Tj T*
+(Issue: Unresolved unauthorized purchase dispute \($412.80\).) Tj T*
+(Narrative: Reported fraudulent electronics charge within 24 hours. Case) Tj T*
+(stalled for 45 days with no provisional credit issued.) Tj T*
+(Timely Response: Yes | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901244] 2026-02-11 | Issuer: Harborstone Financial | State: FL) Tj T*
+(Issue: Annual fee billed after written account cancellation.) Tj T*
+(Narrative: Closed card in January. Harborstone still billed $95 annual) Tj T*
+(fee in February and sent automated past-due notices.) Tj T*
+(Timely Response: No | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901246] 2026-03-08 | Issuer: Harborstone Financial | State: WA) Tj T*
+(Issue: Stalled merchant chargeback dispute \($680.00\).) Tj T*
+(Narrative: Merchant never shipped item. Harborstone closed dispute) Tj T*
+(without reviewing tracking proof. No response after 30 days.) Tj T*
+(Timely Response: No | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901247] 2026-03-19 | Issuer: Apex National Bank | State: CA) Tj T*
+(Issue: Unexpected late fee despite active autopay.) Tj T*
+(Narrative: Autopay triggered on due date, bank assessed $35 fee anyway.) Tj T*
+(Timely Response: Yes | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901256] 2026-08-19 | Issuer: Harborstone Financial | State: AZ) Tj T*
+(Issue: Account closed without prior 15-day notice.) Tj T*
+(Narrative: Card declined at airport with zero email or SMS warning.) Tj T*
+(Timely Response: No | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901258] 2026-09-25 | Issuer: Harborstone Financial | State: TX) Tj T*
+(Issue: Repeated autopay late-fee assessment \($40.00\).) Tj T*
+(Narrative: Third consecutive month of settlement-lag late fees.) Tj T*
+(Timely Response: No | Consumer Disputed: Yes) Tj T*
+() Tj T*
+([CASE CFPB-901260] 2026-11-02 | Issuer: Apex National Bank | State: WA) Tj T*
+(Issue: Unexpected late fee despite active autopay.) Tj T*
+(Narrative: Full balance paid via autopay, late fee still posted.) Tj T*
+(Timely Response: Yes | Consumer Disputed: Yes) Tj T*
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000003122 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+3192
+%%EOF

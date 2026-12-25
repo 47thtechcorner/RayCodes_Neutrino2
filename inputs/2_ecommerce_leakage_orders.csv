@@ -1,0 +1,14 @@
+order_id,customer_state,order_status,purchase_ts,estimated_delivery_ts,delivered_ts,seller_id,product_category,price,freight_value,payment_type,review_score,review_comment
+ORD-1001,SP,delivered,2018-03-01,2018-03-10,2018-03-08,SEL-21,health_beauty,89.90,14.20,credit_card,5,Arrived early and well packed.
+ORD-1002,RJ,delivered,2018-03-02,2018-03-11,2018-03-19,SEL-44,electronics,249.00,28.50,credit_card,1,8 days late and box was crushed.
+ORD-1003,MG,delivered,2018-03-04,2018-03-14,2018-03-22,SEL-44,electronics,199.00,24.00,boleto,1,Delayed over a week; charger defective.
+ORD-1004,SP,delivered,2018-03-05,2018-03-12,2018-03-11,SEL-12,home_decor,120.00,16.00,credit_card,5,Great quality.
+ORD-1005,BA,delivered,2018-03-07,2018-03-18,2018-03-27,SEL-89,furniture_decor,310.00,45.00,credit_card,2,Shipping took forever; missing screws.
+ORD-1006,RS,delivered,2018-03-09,2018-03-19,2018-03-28,SEL-44,electronics,179.00,22.00,credit_card,1,Late delivery again from this seller.
+ORD-1007,SP,delivered,2018-03-11,2018-03-16,2018-03-15,SEL-21,health_beauty,64.50,11.00,voucher,5,Fast dispatch.
+ORD-1008,PR,delivered,2018-03-12,2018-03-22,2018-03-30,SEL-89,furniture_decor,275.00,39.00,credit_card,1,8 days overdue and scratched frame.
+ORD-1009,RJ,canceled,2018-03-14,2018-03-24,,SEL-44,electronics,215.00,25.00,boleto,1,Order canceled after 10 days with no tracking.
+ORD-1010,SP,delivered,2018-03-15,2018-03-21,2018-03-20,SEL-12,home_decor,95.00,13.50,credit_card,4,Good overall.
+ORD-1011,PE,delivered,2018-03-16,2018-03-27,2018-04-04,SEL-89,furniture_decor,340.00,48.00,credit_card,2,Arrived 8 days late.
+ORD-1012,SC,delivered,2018-03-18,2018-03-26,2018-03-25,SEL-21,health_beauty,110.00,15.00,debit_card,5,Perfect condition.
+
